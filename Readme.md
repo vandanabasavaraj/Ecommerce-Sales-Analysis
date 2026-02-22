@@ -1,4 +1,4 @@
-📊 E-Commerce Sales Performance Analysis
+E-Commerce Sales Performance Analysis
 📌 Project Overview
 
 This project performs an end-to-end analysis of an e-commerce retail dataset to uncover insights related to sales performance, profitability, regional trends, and seasonal demand patterns.
